@@ -1,0 +1,144 @@
+# Security+ SY0-701 — Lab 08: Secure Protocols and Network Services
+
+## 1. Objective
+Identify common network and email protocols, their ports, and security functions.
+
+## 2. Protocols and Ports
+
+| Protocol | Port | Purpose |
+|---|---:|---|
+| SSH | 22 | Secure remote administration |
+| DNS | 53 | Domain name resolution |
+| HTTP | 80 | Unencrypted web traffic |
+| HTTPS | 443 | Encrypted web traffic using TLS |
+| FTP | 21 | Unencrypted file transfer |
+| SFTP | 22 | Secure file transfer using SSH |
+| FTPS | 21 / 990 | Secure file transfer using TLS |
+| SMTP | 25 / 465 / 587 | Sending email |
+| POP3 | 110 | Retrieving email |
+| POP3S | 995 | Encrypted POP3 |
+| IMAP | 143 | Email synchronization |
+| IMAPS | 993 | Encrypted IMAP |
+
+## 3. Hands-On Exercise
+
+### Commands and Findings
+
+1. Inspected listening network services using `ss`.
+2. Identified SSH listening on TCP port 22.
+3. Checked HTTPS port 443; no local service was listening.
+4. Identified DNS listening on TCP port 53.
+5. Successfully resolved `google.com` using `nslookup`.
+6. Confirmed OpenSSH client version 10.2p1.
+7. Confirmed OpenSSL version 3.5.5.
+8. Successfully established a TLS connection to `google.com` on port 443.
+9. Retrieved DNS TXT records for Google's domain.
+10. Identified SPF and DMARC records.
+
+## 4. Email Security
+
+- SPF: Identifies authorized email-sending servers.
+- DKIM: Uses digital signatures to verify email authenticity and integrity.
+- DMARC: Defines how receiving servers handle SPF/DKIM authentication failures.
+- TLS: Encrypts data transmitted between systems.
+
+## 5. Security Concepts Demonstrated
+
+- SSH provides encrypted remote administration.
+- HTTPS protects web traffic using TLS.
+- SFTP uses SSH for secure file transfers.
+- FTPS uses TLS to secure FTP.
+- DNS translates domain names into IP addresses.
+- SPF, DKIM, and DMARC help protect against email spoofing.
+
+## 6. Exam Practice
+
+### Additional Practice Results
+
+7. SSH — Correct.
+8. IMAP — Reviewed.
+9. SPF — Correct.
+10. TLS — Correct.
+11. SFTP — Correct.
+12. DMARC — Correct.
+
+Score: 5 of 6 correct.
+
+### Review Areas
+- IMAP synchronizes email across devices.
+- POP3 traditionally downloads email to a device.
+
+## 7. Results
+
+## Additional Security+ Exam Practice — Questions 7–12
+
+**Question 7 — Secure Remote Administration**
+
+An IT technician needs to securely administer a Linux server remotely. Which protocol should be used?
+
+A. Telnet  
+B. FTP  
+C. SSH  
+D. HTTP
+
+**Answer: C. SSH**
+
+**Question 8 — Email Synchronization**
+
+A company wants employees to access the same mailbox from their laptop, phone, and desktop while keeping messages synchronized.
+
+A. POP3  
+B. SMTP  
+C. IMAP  
+D. FTP
+
+**Answer: C. IMAP**
+
+**Question 9 — Email Authentication**
+
+Which technology identifies authorized sending mail servers for a domain?
+
+A. SPF  
+B. IMAP  
+C. TLS  
+D. POP3
+
+**Answer: A. SPF**
+
+**Question 10 — Website Encryption**
+
+An employee receives a warning that a website's security certificate has expired. Which technology is most directly involved in securing that website's connection?
+
+A. FTP  
+B. TLS  
+C. SMTP  
+D. POP3
+
+**Answer: B. TLS**
+
+**Question 11 — Secure File Transfer**
+
+A technician needs to transfer files securely to a Linux server using SSH encryption. Which protocol should be used?
+
+A. FTP  
+B. FTPS  
+C. SFTP  
+D. SMTP
+
+**Answer: C. SFTP**
+
+**Question 12 — Email Authentication Policy**
+
+A company configures SPF and DKIM but also wants receiving mail servers to know what action to take when an email fails authentication.
+
+A. SMTP  
+B. DMARC  
+C. IMAP  
+D. TLS
+
+**Answer: B. DMARC**
+
+### Results
+
+- Score: 5 of 6 correct.
+- Review: IMAP versus POP3.
